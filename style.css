@@ -1,0 +1,41 @@
+.header{
+    background-image: url('https://i.pinimg.com/736x/f1/ca/4a/f1ca4a2b4143a4ce875b20261bc91a4c.jpg');
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+/* .aa{
+    clip-path: polygon(0 0, 100% 0, 85% 100%, 14% 100%);
+} */
+.text p{
+    font-size: 80px;
+}
+.buy{
+    padding: 20px 80px;
+    background-color: gray;
+    border-radius: 10px;
+}
+.card-image{
+    height: 280px;
+    overflow: hidden;
+}
+.qr-for-scan{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.qr-for-scan .qr-dollar{
+    height: 10px;
+}
+.qr-for-scan .qr-dollar img{
+    height: 100vh;
+}
+.qr-for-scan .qr-reil{
+    height: 10px;
+    margin-left:  20px;
+}
+.qr-for-scan .qr-reil img{
+    height: 100vh;
+}
